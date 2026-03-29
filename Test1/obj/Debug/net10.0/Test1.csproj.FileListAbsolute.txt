@@ -1,0 +1,15 @@
+D:\Github\ASP.NET-Learning-Test\Test1\bin\Debug\net10.0\Test1.exe
+D:\Github\ASP.NET-Learning-Test\Test1\bin\Debug\net10.0\Test1.deps.json
+D:\Github\ASP.NET-Learning-Test\Test1\bin\Debug\net10.0\Test1.runtimeconfig.json
+D:\Github\ASP.NET-Learning-Test\Test1\bin\Debug\net10.0\Test1.dll
+D:\Github\ASP.NET-Learning-Test\Test1\bin\Debug\net10.0\Test1.pdb
+D:\Github\ASP.NET-Learning-Test\Test1\obj\Debug\net10.0\Test1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Github\ASP.NET-Learning-Test\Test1\obj\Debug\net10.0\Test1.AssemblyInfoInputs.cache
+D:\Github\ASP.NET-Learning-Test\Test1\obj\Debug\net10.0\Test1.AssemblyInfo.cs
+D:\Github\ASP.NET-Learning-Test\Test1\obj\Debug\net10.0\Test1.csproj.CoreCompileInputs.cache
+D:\Github\ASP.NET-Learning-Test\Test1\obj\Debug\net10.0\Test1.sourcelink.json
+D:\Github\ASP.NET-Learning-Test\Test1\obj\Debug\net10.0\Test1.dll
+D:\Github\ASP.NET-Learning-Test\Test1\obj\Debug\net10.0\refint\Test1.dll
+D:\Github\ASP.NET-Learning-Test\Test1\obj\Debug\net10.0\Test1.pdb
+D:\Github\ASP.NET-Learning-Test\Test1\obj\Debug\net10.0\Test1.genruntimeconfig.cache
+D:\Github\ASP.NET-Learning-Test\Test1\obj\Debug\net10.0\ref\Test1.dll
